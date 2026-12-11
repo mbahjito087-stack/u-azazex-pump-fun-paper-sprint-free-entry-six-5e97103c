@@ -44,11 +44,11 @@ MIN_STAKE = 15_000_000              # comfortably above the 0.01 round trip
 MAX_TOTAL_EXPOSURE = 700_000_000    # 0.7 SOL across all open positions
 
 # --- exits ---------------------------------------------------------------
-TAKE_PROFIT = 1.40                  # +45% vs average entry price: sell all
+TAKE_PROFIT = 1.18                  # +45% vs average entry price: sell all
 TRAIL_ARM = 1.10                    # after +22%, trail the peak ...
-TRAIL_DROP = 0.92                   # ... and exit 12% below that peak
-STOP_LOSS = 0.90                    # -18%: thesis is wrong, leave
-SOFT_TIME_SLOTS = 500              # ~7.5 min: leave unless clearly winning
+TRAIL_DROP = 0.95                   # ... and exit 12% below that peak
+STOP_LOSS = 0.92                    # -18%: thesis is wrong, leave
+SOFT_TIME_SLOTS = 350              # ~7.5 min: leave unless clearly winning
 HARD_TIME_SLOTS = 1000              # ~20 min: always leave
 SLIPPAGE_BPS = 900
 
