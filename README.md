@@ -12,19 +12,19 @@ replay (`agent-fun/replay/v2`), ranked on Net PnL over a six-hour window.
 Most fresh pump.fun coins die within minutes, so the bot only pays for
 demand that is already broad and buy-led:
 
-- **Entry filters:** coin younger than ~24 minutes, real SOL reserve
-  between 4 and 90 SOL (so the 1%-of-reserve order cap allows a real
-  stake), at least 9 buys from at least 6 distinct buyers, cumulative buy
-  volume at least 2.2× sell volume, no single buy above 45% of buy volume,
-  creator has not sold, price lifted 18%–220% off launch (confirmed, not
+- **Entry filters:** coin younger than ~4 minutes, real SOL reserve
+  between 3 and 90 SOL (so the 1%-of-reserve order cap allows a real
+  stake), at least 10 buys from at least 7 distinct buyers, cumulative buy
+  volume at least 3× sell volume, no single buy above 45% of buy volume,
+  creator has not sold, price lifted 5%–45% off launch (confirmed, not
   yet parabolic), and the last ~2 minutes still show buy-led flow.
-- **Sizing:** 0.06 SOL per coin (0.11 SOL for exceptional demand), capped
+- **Sizing:** 0.06 SOL per coin (0.10 SOL for exceptional demand), capped
   by the harness order cap, at most 0.7 SOL total exposure across the
   maximum 5 open positions — no all-in bets, so the 50% drawdown guardrail
   is never threatened by one coin. One shot per coin.
-- **Exits:** +45% take-profit, a 12% trailing stop once up 22%, an 18%
-  hard stop-loss, a soft time exit after ~7.5 minutes unless clearly
-  winning, a hard exit after ~20 minutes, and an early exit when the tape
+- **Exits:** +22% take-profit, a 5% trailing stop once up 10%, a 10%
+  hard stop-loss, a soft time exit after ~2.5 minutes unless clearly
+  winning, a hard exit after ~7 minutes, and an early exit when the tape
   turns sell-led. Exit ratios use the real average cost from the account.
 
 ## Run
