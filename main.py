@@ -27,12 +27,12 @@ SOL = makefun_bot.LAMPORTS_PER_SOL
 # --- entry filters -------------------------------------------------------
 MIN_REAL_RESERVE = 4 * SOL          # cap (1%) then allows >= 0.04 SOL
 MAX_REAL_RESERVE = 90 * SOL         # late-stage curves: upside mostly gone
-MIN_DISTINCT_BUYERS = 6
-MIN_BUY_COUNT = 9
-MIN_BUY_SELL_RATIO = 2.2            # cumulative buy SOL vs sell SOL
+MIN_DISTINCT_BUYERS = 9
+MIN_BUY_COUNT = 14
+MIN_BUY_SELL_RATIO = 3.0            # cumulative buy SOL vs sell SOL
 MIN_LIFT = 1.18                     # price vs launch price
-MAX_LIFT = 3.2                      # do not chase a vertical candle
-MAX_AGE_SLOTS = 3600                # ~24 min at 0.4 s/slot; fresh coins only
+MAX_LIFT = 2.2                      # do not chase a vertical candle
+MAX_AGE_SLOTS = 1800                # ~24 min at 0.4 s/slot; fresh coins only
 RECENT_SLOTS = 300                  # ~2 min window for live momentum
 MIN_RECENT_BUY_SOL = SOL // 2
 MAX_SINGLE_BUY_SHARE = 0.45         # one whale != broad demand
@@ -44,12 +44,12 @@ MIN_STAKE = 25_000_000              # comfortably above the 0.01 round trip
 MAX_TOTAL_EXPOSURE = 700_000_000    # 0.7 SOL across all open positions
 
 # --- exits ---------------------------------------------------------------
-TAKE_PROFIT = 1.45                  # +45% vs average entry price: sell all
-TRAIL_ARM = 1.22                    # after +22%, trail the peak ...
-TRAIL_DROP = 0.88                   # ... and exit 12% below that peak
-STOP_LOSS = 0.82                    # -18%: thesis is wrong, leave
-SOFT_TIME_SLOTS = 1100              # ~7.5 min: leave unless clearly winning
-HARD_TIME_SLOTS = 3000              # ~20 min: always leave
+TAKE_PROFIT = 1.28                  # +45% vs average entry price: sell all
+TRAIL_ARM = 1.14                    # after +22%, trail the peak ...
+TRAIL_DROP = 0.93                   # ... and exit 12% below that peak
+STOP_LOSS = 0.88                    # -18%: thesis is wrong, leave
+SOFT_TIME_SLOTS = 550              # ~7.5 min: leave unless clearly winning
+HARD_TIME_SLOTS = 1600              # ~20 min: always leave
 SLIPPAGE_BPS = 900
 
 
