@@ -27,9 +27,9 @@ SOL = makefun_bot.LAMPORTS_PER_SOL
 # --- entry filters -------------------------------------------------------
 MIN_REAL_RESERVE = 3 * SOL          # cap (1%) then allows >= 0.04 SOL
 MAX_REAL_RESERVE = 90 * SOL         # late-stage curves: upside mostly gone
-MIN_DISTINCT_BUYERS = 5
-MIN_BUY_COUNT = 7
-MIN_BUY_SELL_RATIO = 2.5            # cumulative buy SOL vs sell SOL
+MIN_DISTINCT_BUYERS = 7
+MIN_BUY_COUNT = 10
+MIN_BUY_SELL_RATIO = 3.0            # cumulative buy SOL vs sell SOL
 MIN_LIFT = 1.05                     # price vs launch price
 MAX_LIFT = 1.45                      # do not chase a vertical candle
 MAX_AGE_SLOTS = 600                # ~24 min at 0.4 s/slot; fresh coins only
@@ -38,8 +38,8 @@ MIN_RECENT_BUY_SOL = SOL // 3
 MAX_SINGLE_BUY_SHARE = 0.45         # one whale != broad demand
 
 # --- sizing --------------------------------------------------------------
-BASE_STAKE = 35_000_000             # 0.06 SOL
-STRONG_STAKE = 60_000_000          # 0.11 SOL when demand is exceptional
+BASE_STAKE = 60_000_000             # 0.06 SOL
+STRONG_STAKE = 100_000_000          # 0.11 SOL when demand is exceptional
 MIN_STAKE = 15_000_000              # comfortably above the 0.01 round trip
 MAX_TOTAL_EXPOSURE = 700_000_000    # 0.7 SOL across all open positions
 
