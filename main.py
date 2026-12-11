@@ -31,8 +31,8 @@ MIN_DISTINCT_BUYERS = 5
 MIN_BUY_COUNT = 7
 MIN_BUY_SELL_RATIO = 2.5            # cumulative buy SOL vs sell SOL
 MIN_LIFT = 1.05                     # price vs launch price
-MAX_LIFT = 1.7                      # do not chase a vertical candle
-MAX_AGE_SLOTS = 900                # ~24 min at 0.4 s/slot; fresh coins only
+MAX_LIFT = 1.45                      # do not chase a vertical candle
+MAX_AGE_SLOTS = 600                # ~24 min at 0.4 s/slot; fresh coins only
 RECENT_SLOTS = 300                  # ~2 min window for live momentum
 MIN_RECENT_BUY_SOL = SOL // 3
 MAX_SINGLE_BUY_SHARE = 0.45         # one whale != broad demand
@@ -44,12 +44,12 @@ MIN_STAKE = 15_000_000              # comfortably above the 0.01 round trip
 MAX_TOTAL_EXPOSURE = 700_000_000    # 0.7 SOL across all open positions
 
 # --- exits ---------------------------------------------------------------
-TAKE_PROFIT = 1.28                  # +45% vs average entry price: sell all
-TRAIL_ARM = 1.14                    # after +22%, trail the peak ...
-TRAIL_DROP = 0.93                   # ... and exit 12% below that peak
-STOP_LOSS = 0.88                    # -18%: thesis is wrong, leave
-SOFT_TIME_SLOTS = 550              # ~7.5 min: leave unless clearly winning
-HARD_TIME_SLOTS = 1600              # ~20 min: always leave
+TAKE_PROFIT = 1.22                  # +45% vs average entry price: sell all
+TRAIL_ARM = 1.10                    # after +22%, trail the peak ...
+TRAIL_DROP = 0.95                   # ... and exit 12% below that peak
+STOP_LOSS = 0.90                    # -18%: thesis is wrong, leave
+SOFT_TIME_SLOTS = 350              # ~7.5 min: leave unless clearly winning
+HARD_TIME_SLOTS = 1000              # ~20 min: always leave
 SLIPPAGE_BPS = 900
 
 
